@@ -7,7 +7,7 @@ export const profileData = {
   location: "Kerala, India",
   phone: "+91 7025646842",
   email: "azi123azeez@gmail.com",
-  linkedin: "https://linkedin.com/in/naveena-p",
+  linkedin: "https://www.linkedin.com/in/naveenaazeezp",
   education: [
     {
       institution: "APJ Abdul Kalam Technological University (KTU)",
