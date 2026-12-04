@@ -42,7 +42,7 @@ export default function Hero() {
       <div className="md:col-span-5 flex justify-center md:justify-end">
         <div className="relative h-72 w-64 overflow-hidden rounded-2xl border border-neutral-800 bg-neutral-900 sm:h-80 sm:w-72">
           <Image
-            src="/avatar.jpg"
+            src="/avatar.png"
             alt={profileData.greeting}
             fill
             className="object-cover grayscale contrast-125"
